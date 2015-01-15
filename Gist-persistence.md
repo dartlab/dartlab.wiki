@@ -28,6 +28,14 @@ This file stores metadata used by DartLab. Here is an example of its content:
 
 > Note: I choosed to prefix the file name with a dot so the file is on top when viewed on Gist.
 
+# Gist fields
+
+The gist `description` field should be used to store and retrieve the sample's name, if any.
+
+```
+"description": "Hello World!",
+```
+
 # Examples
 
 - https://gist.github.com/anonymous/d1d1d4274bc4a3bd2d57
